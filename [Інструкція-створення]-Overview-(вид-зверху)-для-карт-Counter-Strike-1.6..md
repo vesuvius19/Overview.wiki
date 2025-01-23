@@ -25,4 +25,7 @@
 * **map ім'я_карти** (наприклад fy_snow)
 
 Повинно з'явитися щось на кшталт цього:
-<center><img src="https://github.com/user-attachments/assets/902bd90a-c1fc-434e-bf53-d1b698d07044" width="800" height="600"></center>
+<p align="center">
+  <img width="800" height="650" src="https://github.com/user-attachments/assets/902bd90a-c1fc-434e-bf53-d1b698d07044">
+</p>
+
