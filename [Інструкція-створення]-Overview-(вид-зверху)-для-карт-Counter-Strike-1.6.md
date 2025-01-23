@@ -66,7 +66,7 @@
 Також не забудьте змінити назву малюнка на свою. Збережіть файл з назвою вашої карти, наприклад `fy_snow.txt` в папці `«cstrike/overviews»`.
 
 На цьому все! Запускайте Counter-Strike та насолоджуйтесь малюнком зверху в режимі спектатора.
-[Готові overview (вид зверху) для карт](https://github.com/vesuvius19/overview "Готові overview (вид зверху) для карт")    
-Думаю, стаття буде корисна. Дякую.
 
-Це мій метод створення overview, але запозичено було з даного[Джерела](https://web.archive.org/web/20161020074821/https://cs-mapper.com/tutorials/t21overview32.shtml "Джерело")    
+# [Готові overview (вид зверху) для карт](https://github.com/vesuvius19/overview "Готові overview (вид зверху) для карт")    
+
+Це мій метод створення overview, але запозичено було з даного [Джерела](https://web.archive.org/web/20161020074821/https://cs-mapper.com/tutorials/t21overview32.shtml "Джерело")    
